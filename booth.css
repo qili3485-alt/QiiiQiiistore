@@ -1,0 +1,44 @@
+.feltFrame .board{background:#ab744a url(cork.webp) center/cover;background-blend-mode:multiply;border-color:#ffe9d1}
+.feltFrame .board{background-color:#efdbc4}
+.roll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.roll a{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.roll img{display:block;width:100%;height:min(55vh,490px);object-fit:contain;background:#fff5fa}
+.pager,.pbRow,.inks,.pbHead{display:flex;align-items:center;justify-content:center;gap:8px}
+.pager{margin-top:8px;font:italic bold 15px Georgia;color:#395995}
+.pager button{padding:1px 14px;font:22px Georgia}
+.puri{width:min(100%,530px);margin:18px auto 60px;text-align:center;color:#733852;font: bold 13px Arial}
+.puri [hidden]{display:none!important}
+.pbHead{justify-content:space-between;font: bold 12px monospace;margin-bottom:7px}
+.puri button{padding:8px 13px;border-radius:7px;border:1px solid #cb87a5;background:linear-gradient(white,#ffe5ed);box-shadow:0 2px #ce91aa,inset 0 0 0 2px #fff9;color:#843c61;font:bold 14px Arial}
+.puri .pbHead button{background:none;border:none;box-shadow:none;color:#365993;text-decoration:underline;font:italic bold 16px Georgia}
+.machine{background:linear-gradient(120deg,#fffafd,#ffdfec 45%,#fff1f9);border:2px solid #df92b6;box-shadow:inset 0 0 0 5px white,0 5px #c47b9d,0 9px 18px #97507426;border-radius:23px;padding:13px}
+.lightbar{background:radial-gradient(#fff6 1px,transparent 2px) 0 0/8px 8px,linear-gradient(#ff9ac9,#f2509a);color:white;text-shadow:1px 2px #b13d75;border-radius:12px 12px 3px 3px;line-height:48px;letter-spacing:2px}
+.lightbar em{font:bold italic clamp(22px,6vw,32px) Georgia;letter-spacing:-1px}
+.screen{position:relative;margin:auto;border:5px ridge #fbdce8;background:repeating-linear-gradient(45deg,#fff8fcaa 0 10px,#ffd9e98c 10px 20px),repeating-linear-gradient(-45deg,#fff 0 10px,#ffdeec 10px 20px);width:min(100%,48vh);aspect-ratio:1}
+.screen canvas,.screen video,.pbWelcome{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen video{transform:scaleX(-1)}
+.pbWelcome{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:radial-gradient(ellipse,#fffc 30%,transparent 75%)}
+.pbWelcome strong{font:italic bold clamp(32px,8vw,48px) Georgia;color:#ed408e;text-shadow:2px 2px white;letter-spacing:-2px}
+.pbWelcome small{font-size:12px}
+.puri button.active,.puri .pbWelcome button,.puri button[data-id=save],.puri button[data-id=snap]{background:linear-gradient(#ff93c6,#f34792);color:white;border-color:#dc508a;text-shadow:0 1px #b14370}
+.puri button:hover{border-color:#fd3889}
+.puri button:disabled{opacity:.55}
+.pbMsg{padding:9px 0;font:12px Arial}
+.pbRow{flex-wrap:wrap;margin-top:7px}
+.tabs button{flex:1;padding:9px 0}
+.pens,.stamps{margin-top:9px;padding:10px;border:1px solid #e8b0ca;background:#fffc;border-radius:8px}
+.inks{gap:clamp(4px,1.5vw,10px)}
+.inks button{padding:0;border-radius:50%;width:9%;max-width:35px;aspect-ratio:1;box-shadow:inset 0 0 0 2px white}
+.chosen{outline:2px solid #534576}
+.puri input{accent-color:#ed478e;width:36%}
+.stamps{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-height:167px;overflow:auto}
+.stamps button{padding:2px;background:white;border-color:#fad0df;box-shadow:none;min-width:0}
+.stamps canvas{width:100%;height:48px;object-fit:contain}
+@media(max-width:540px){.machine{padding:9px}.pbRow{gap:4px}.puri button{font-size:12px;padding:8px}.tabs button{padding:9px 0}.pbHead{font-size:10px}.pbHead button{padding:4px}.stamps{grid-template-columns:repeat(5,1fr)}nav button{white-space:nowrap;font-size:14px}}
+.puri input[type=range]{position:static;opacity:1;appearance:auto;width:38%;height:26px;cursor:pointer}.roll a{width:100%;display:block}.roll{width:100%;max-width:100%}
+.card .item img[src="8.webp"]{object-fit:contain;transform:scale(.75);transform-origin:center}
+.card .item:hover img[src="8.webp"]{transform:rotate(-4deg) scale(.79)}
+.post.boothLink{background:#ffe6f2;color:#b41c62;border-color:#ed8eba}
+.post.boothLink:hover{background:#ffd4e9}
+.puri .pbWelcome{padding:0 10px;text-align:center;justify-content:center;align-items:center}
+.puri .pbWelcome strong{font-size:clamp(24px,min(10vw,6vh),46px)}
